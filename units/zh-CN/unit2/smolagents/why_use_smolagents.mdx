@@ -27,11 +27,17 @@ smolagents 在以下情况下是最理想的：
 ### 代码 vs. JSON 操作
 与其他框架中的智能体以 JSON 形式编写操作不同，`smolagents` **专注于代码中的工具调用**，简化了执行过程。这是因为无需解析 JSON 来构建调用工具的代码：输出可以直接执行。
 
-下图展示了这种差异：
+同一任务分成两张图：先看文本或 JSON 操作，再看代码操作。
 
-![代码 vs. JSON 操作](https://huggingface.co/datasets/huggingface/documentation-images/resolve/main/transformers/code_vs_json_actions.png)
+<include>
+{"path": "../../../en/unit2/smolagents/diagrams/json-actions.html"}
+</include>
 
-要回顾代码与 JSON 操作之间的区别，您可以重新访问 [第 1 单元的操作部分](https://huggingface.co/learn/agents-course/unit1/actions#actions-enabling-the-agent-to-engage-with-its-environment)。
+<include>
+{"path": "../../../en/unit2/smolagents/diagrams/code-actions.html"}
+</include>
+
+若要回顾原来的并排图，可以重新查看 [第 1 单元的操作部分](https://huggingface.co/learn/agents-course/unit1/actions#actions-enabling-the-agent-to-engage-with-its-environment)。
 
 ### `smolagents` 中的智能体类型
 

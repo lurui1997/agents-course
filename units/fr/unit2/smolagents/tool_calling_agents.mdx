@@ -35,7 +35,11 @@ Ce blob JSON est ensuite utilisé pour exécuter les appels d'outils.
 
 Bien que `smolagents` se concentre principalement sur les `CodeAgent` puisqu'[ils performent mieux dans l'ensemble](https://huggingface.co/papers/2402.01030), les `ToolCallingAgent` peuvent être efficaces pour des systèmes simples qui ne nécessitent pas de gestion de variables ou d'appels d'outils complexes.
 
-![Code vs JSON Actions](https://huggingface.co/datasets/huggingface/documentation-images/resolve/main/transformers/code_vs_json_actions.png)  
+Les actions en texte ou JSON utilisent un appel d'outil par étape :
+
+<include>
+{"path": "../../../en/unit2/smolagents/diagrams/json-actions.html"}
+</include>
 
 ## Comment fonctionnent *ToolCallingAgent* ?  
 

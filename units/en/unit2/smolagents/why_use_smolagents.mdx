@@ -27,11 +27,17 @@ smolagents is ideal when:
 ### Code vs. JSON Actions
 Unlike other frameworks where agents write actions in JSON, `smolagents` **focuses on tool calls in code**, simplifying the execution process. This is because there's no need to parse the JSON in order to build code that calls the tools: the output can be executed directly.
 
-The following diagram illustrates this difference:
+The same task is shown twice below. Read the text-or-JSON panel first, then the code panel.
 
-![Code vs. JSON actions](https://huggingface.co/datasets/huggingface/documentation-images/resolve/main/transformers/code_vs_json_actions.png)
+<include>
+{"path": "./diagrams/json-actions.html"}
+</include>
 
-To review the difference between Code vs JSON Actions, you can revisit [the Actions Section in Unit 1](https://huggingface.co/learn/agents-course/unit1/actions#actions-enabling-the-agent-to-engage-with-its-environment).
+<include>
+{"path": "./diagrams/code-actions.html"}
+</include>
+
+To review the original side-by-side figure, revisit [the Actions section in Unit 1](https://huggingface.co/learn/agents-course/unit1/actions#actions-enabling-the-agent-to-engage-with-its-environment).
 
 ### Agent Types in `smolagents`
 

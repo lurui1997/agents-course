@@ -10,8 +10,15 @@ Los agentes de código son el tipo de agente predeterminado en `smolagents`. Gen
 
 Su enfoque simplificado reduce el número de acciones requeridas, simplifica operaciones complejas y permite la reutilización de funciones de código existentes. `smolagents` proporciona un marco ligero para construir agentes de código, implementado en aproximadamente 1,000 líneas de código.
 
-![Acciones de Código vs JSON](https://huggingface.co/datasets/huggingface/documentation-images/resolve/main/transformers/code_vs_json_actions.png)
-Gráfico del artículo [Executable Code Actions Elicit Better LLM Agents](https://huggingface.co/papers/2402.01030)
+<include>
+{"path": "../../../en/unit2/smolagents/diagrams/json-actions.html"}
+</include>
+
+<include>
+{"path": "../../../en/unit2/smolagents/diagrams/code-actions.html"}
+</include>
+
+Versión simplificada de la figura del artículo [Executable Code Actions Elicit Better LLM Agents](https://huggingface.co/papers/2402.01030). Primero el panel de texto o JSON, y después el panel de código.
 
 > [!TIP]
 > Si quieres aprender más sobre por qué los agentes de código son efectivos, consulta <a href="https://huggingface.co/docs/smolagents/en/conceptual_guides/intro_agents#code-agents" target="_blank">esta guía</a> de la documentación de smolagents.
@@ -20,7 +27,7 @@ Gráfico del artículo [Executable Code Actions Elicit Better LLM Agents](https:
 
 En un proceso de agente de múltiples pasos, el LLM escribe y ejecuta acciones, típicamente involucrando llamadas a herramientas externas. Los enfoques tradicionales utilizan un formato JSON para especificar nombres de herramientas y argumentos como cadenas de texto, **que el sistema debe analizar para determinar qué herramienta ejecutar**.
 
-Sin embargo, la investigación muestra que **los LLMs que llaman a herramientas funcionan más efectivamente con código directamente**. Este es un principio fundamental de `smolagents`, como se muestra en el diagrama anterior del artículo [Executable Code Actions Elicit Better LLM Agents](https://huggingface.co/papers/2402.01030).
+Sin embargo, la investigación muestra que **los LLMs que llaman a herramientas funcionan más efectivamente con código directamente**. Este es un principio fundamental de `smolagents`, como se muestra en los paneles anteriores del artículo [Executable Code Actions Elicit Better LLM Agents](https://huggingface.co/papers/2402.01030).
 
 Escribir acciones en código en lugar de JSON ofrece varias ventajas clave:
 

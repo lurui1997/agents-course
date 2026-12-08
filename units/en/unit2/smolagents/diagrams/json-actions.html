@@ -1,0 +1,41 @@
+<div style="margin: 1.25rem 0 1.5rem; overflow-x: auto;">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 628" style="width: 100%; max-width: 720px; height: auto; display: block; background: #FFFFFF;">
+<title>Text or JSON actions</title>
+<desc>A text or JSON agent prices one country with three separate tool calls, then repeats that work for the other countries and adds shipping. The answer is Japan at 904.00 USD.</desc>
+<rect x="0.5" y="0.5" width="719" height="627" rx="18" fill="#FFFFFF" stroke="#E7E5E4"></rect>
+<rect x="0.5" y="0.5" width="6" height="627" rx="3" fill="#FB7185"></rect>
+<text x="28" y="40" text-anchor="start" font-family="Inter, sans-serif" font-size="12" font-weight="600" fill="#BE123C">1 OF 2</text>
+<text x="28" y="70" text-anchor="start" font-family="Inter, sans-serif" font-size="22" font-weight="600" fill="#1C1917">Text or JSON actions</text>
+<text x="28" y="96" text-anchor="start" font-family="Inter, sans-serif" font-size="14" font-weight="400" fill="#57534E">Each tool call is its own step. The agent waits for a result before the next call.</text>
+<rect x="24" y="118" width="672" height="58" rx="12" fill="#F5F3FF"></rect>
+<rect x="40" y="136.0" width="76" height="22" rx="11" fill="#F5F3FF"></rect>
+<text x="78.0" y="151.0" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" font-weight="600" fill="#6D28D9">Think</text>
+<text x="132" y="153" text-anchor="start" font-family="Inter, sans-serif" font-size="15" font-weight="500" fill="#1C1917">Compare the final price in USD for each country.</text>
+<rect x="24" y="188" width="672" height="78" rx="12" fill="#FFFBEB"></rect>
+<rect x="40" y="216.0" width="76" height="22" rx="11" fill="#FFFBEB"></rect>
+<text x="78.0" y="231.0" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" font-weight="600" fill="#B45309">Action</text>
+<text x="132" y="214" text-anchor="start" font-family="Inter, sans-serif" font-size="15" font-weight="600" fill="#1C1917">lookup_rates</text>
+<text x="132" y="234" text-anchor="start" font-family="Inter, sans-serif" font-size="14" font-weight="400" fill="#57534E">country = Germany</text>
+<text x="132" y="254" text-anchor="start" font-family="Inter, sans-serif" font-size="14" font-weight="500" fill="#15803D">returns exchange rate 1.1 and tax rate 0.19</text>
+<rect x="24" y="278" width="672" height="78" rx="12" fill="#FFFBEB"></rect>
+<rect x="40" y="306.0" width="76" height="22" rx="11" fill="#FFFBEB"></rect>
+<text x="78.0" y="321.0" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" font-weight="600" fill="#B45309">Action</text>
+<text x="132" y="304" text-anchor="start" font-family="Inter, sans-serif" font-size="15" font-weight="600" fill="#1C1917">lookup_phone_price</text>
+<text x="132" y="324" text-anchor="start" font-family="Inter, sans-serif" font-size="14" font-weight="400" fill="#57534E">model = CodeAct 1, country = Germany</text>
+<text x="132" y="344" text-anchor="start" font-family="Inter, sans-serif" font-size="14" font-weight="500" fill="#15803D">returns local price 700</text>
+<rect x="24" y="368" width="672" height="78" rx="12" fill="#FFFBEB"></rect>
+<rect x="40" y="396.0" width="76" height="22" rx="11" fill="#FFFBEB"></rect>
+<text x="78.0" y="411.0" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" font-weight="600" fill="#B45309">Action</text>
+<text x="132" y="394" text-anchor="start" font-family="Inter, sans-serif" font-size="15" font-weight="600" fill="#1C1917">convert_and_tax</text>
+<text x="132" y="414" text-anchor="start" font-family="Inter, sans-serif" font-size="14" font-weight="400" fill="#57534E">price = 700, exchange rate = 1.1, tax rate = 0.19</text>
+<text x="132" y="434" text-anchor="start" font-family="Inter, sans-serif" font-size="14" font-weight="500" fill="#15803D">returns 916.30 USD</text>
+<rect x="24" y="458" width="672" height="58" rx="12" fill="#F5F5F4"></rect>
+<rect x="40" y="476.0" width="76" height="22" rx="11" fill="#F5F5F4"></rect>
+<text x="78.0" y="491.0" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" font-weight="600" fill="#44403C">Repeat</text>
+<text x="132" y="493" text-anchor="start" font-family="Inter, sans-serif" font-size="15" font-weight="500" fill="#1C1917">Repeat for the other countries, then add shipping.</text>
+<rect x="24" y="528" width="672" height="58" rx="12" fill="#F0F9FF"></rect>
+<rect x="40" y="546.0" width="76" height="22" rx="11" fill="#F0F9FF"></rect>
+<text x="78.0" y="561.0" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" font-weight="600" fill="#0369A1">Answer</text>
+<text x="132" y="563" text-anchor="start" font-family="Inter, sans-serif" font-size="15" font-weight="600" fill="#1C1917">Japan is the most cost-effective country, at 904.00 USD.</text>
+</svg>
+</div>
