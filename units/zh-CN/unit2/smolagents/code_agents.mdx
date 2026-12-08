@@ -10,8 +10,15 @@
 
 它们的简化方法减少了所需操作的数量，简化了复杂操作，并实现了对现有代码函数的重用。`smolagents` 提供了一个轻量级框架，用约 1,000 行代码实现构建代码智能体（code agents）。
 
-![代码与 JSON 操作对比](https://huggingface.co/datasets/huggingface/documentation-images/resolve/main/transformers/code_vs_json_actions.png)
-图片来自论文 [Executable Code Actions Elicit Better LLM Agents](https://huggingface.co/papers/2402.01030)
+<include>
+{"path": "../../../en/unit2/smolagents/diagrams/json-actions.html"}
+</include>
+
+<include>
+{"path": "../../../en/unit2/smolagents/diagrams/code-actions.html"}
+</include>
+
+下图是论文 [Executable Code Actions Elicit Better LLM Agents](https://huggingface.co/papers/2402.01030) 中原图的简化版本。先是文本或 JSON 面板，然后是代码面板。
 
 > [!TIP]
 > 如果你想了解更多关于为什么代码智能体如此有效的信息，请查看 <a href="https://huggingface.co/docs/smolagents/en/conceptual_guides/intro_agents#code-agents" target="_blank">smolagents 文档中的这个指南</a>。
@@ -20,7 +27,7 @@
 
 在多步骤智能体过程中，大语言模型（LLM）编写并执行操作，通常涉及外部工具调用。传统方法使用 JSON 格式来指定工具名称和参数作为字符串，**系统必须解析这些内容以确定要执行哪个工具**。
 
-然而，研究表明，**工具调用型大语言模型直接使用代码工作更有效**。这是 `smolagents` 的核心原则，如上图所示，来自论文 [Executable Code Actions Elicit Better LLM Agents](https://huggingface.co/papers/2402.01030)。
+然而，研究表明，**工具调用型大语言模型直接使用代码工作更有效**。这是 `smolagents` 的核心原则，如上两张图所示，来自论文 [Executable Code Actions Elicit Better LLM Agents](https://huggingface.co/papers/2402.01030)。
 
 用代码而非 JSON 编写操作提供了几个关键优势：
 

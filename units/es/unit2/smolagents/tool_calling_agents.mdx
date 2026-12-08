@@ -34,7 +34,11 @@ Esta estructura JSON se utiliza luego para ejecutar las llamadas a herramientas.
 
 Aunque `smolagents` se centra principalmente en `CodeAgents` ya que [tienen un mejor rendimiento general](https://huggingface.co/papers/2402.01030), los `ToolCallingAgents` pueden ser efectivos para sistemas simples que no requieren manejo de variables o llamadas a herramientas complejas.
 
-![Acciones de Código vs JSON](https://huggingface.co/datasets/huggingface/documentation-images/resolve/main/transformers/code_vs_json_actions.png)  
+Las acciones en texto o JSON usan una llamada a herramienta por paso:
+
+<include>
+{"path": "../../../en/unit2/smolagents/diagrams/json-actions.html"}
+</include>
 
 ## ¿Cómo Funcionan los Agentes de Llamada a Herramientas?  
 

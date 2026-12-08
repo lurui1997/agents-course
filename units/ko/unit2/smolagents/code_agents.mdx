@@ -12,8 +12,15 @@ askForHelpUrl="http://hf.co/join/discord"
 
 이러한 간소화된 접근 방식은 필요한 액션 수를 줄이고, 복잡한 작업을 단순화하며, 기존 코드 함수의 재사용을 가능하게 합니다. `smolagents`는 약 1,000줄의 코드로 구현된 경량 프레임워크를 제공합니다.
 
-![코드 vs JSON 액션](https://huggingface.co/datasets/huggingface/documentation-images/resolve/main/transformers/code_vs_json_actions.png)
-위 이미지는 논문 [Executable Code Actions Elicit Better LLM Agents](https://huggingface.co/papers/2402.01030)에서 가져왔습니다.
+<include>
+{"path": "../../../en/unit2/smolagents/diagrams/json-actions.html"}
+</include>
+
+<include>
+{"path": "../../../en/unit2/smolagents/diagrams/code-actions.html"}
+</include>
+
+논문 [Executable Code Actions Elicit Better LLM Agents](https://huggingface.co/papers/2402.01030)의 그림을 단순화한 버전입니다. 텍스트 또는 JSON 패널이 먼저이고, 코드 패널이 그다음입니다.
 
 <Tip>
 코드 에이전트가 왜 효과적인지 더 알고 싶다면, smolagents 문서의 <a href="https://huggingface.co/docs/smolagents/en/conceptual_guides/intro_agents#code-agents" target="_blank">이 가이드</a>를 참고하세요.
@@ -23,7 +30,7 @@ askForHelpUrl="http://hf.co/join/discord"
 
 다단계 에이전트 프로세스에서 LLM은 일반적으로 외부 도구 호출을 포함하는 액션을 작성하고 실행합니다. 기존 방식은 도구 이름과 인자를 문자열로 지정하는 JSON 형식을 사용하며, **시스템이 어떤 도구를 실행할지 파싱해야 합니다**.
 
-하지만 연구 결과에 따르면, **도구 호출 LLM은 직접 코드를 사용할 때 더 효과적으로 작동합니다**. 이것이 `smolagents`의 핵심 원칙이며, 위의 논문 이미지에서도 확인할 수 있습니다.
+하지만 연구 결과에 따르면, **도구 호출 LLM은 직접 코드를 사용할 때 더 효과적으로 작동합니다**. 이것이 `smolagents`의 핵심 원칙이며, 위의 그림에서도 확인할 수 있습니다.
 
 코드로 액션을 작성하면 다음과 같은 주요 장점이 있습니다:
 

@@ -12,8 +12,15 @@ Code agents are the default agent type in `smolagents`. They generate Python too
 
 Their streamlined approach reduces the number of required actions, simplifies complex operations, and enables reuse of existing code functions. `smolagents` provides a lightweight framework for building code agents, implemented in approximately 1,000 lines of code.
 
-![Code vs JSON Actions](https://huggingface.co/datasets/huggingface/documentation-images/resolve/main/transformers/code_vs_json_actions.png)
-Graphic from the paper [Executable Code Actions Elicit Better LLM Agents](https://huggingface.co/papers/2402.01030)
+<include>
+{"path": "./diagrams/json-actions.html"}
+</include>
+
+<include>
+{"path": "./diagrams/code-actions.html"}
+</include>
+
+Simplified from the figure in [Executable Code Actions Elicit Better LLM Agents](https://huggingface.co/papers/2402.01030). The text-or-JSON panel is first; the code panel follows.
 
 > [!TIP]
 > If you want to learn more about why code agents are effective, check out <a href="https://huggingface.co/docs/smolagents/en/conceptual_guides/intro_agents#code-agents" target="_blank">this guide</a> from the smolagents documentation.
@@ -22,7 +29,7 @@ Graphic from the paper [Executable Code Actions Elicit Better LLM Agents](https:
 
 In a multi-step agent process, the LLM writes and executes actions, typically involving external tool calls. Traditional approaches use a JSON format to specify tool names and arguments as strings, **which the system must parse to determine which tool to execute**.
 
-However, research shows that **tool-calling LLMs work more effectively with code directly**. This is a core principle of `smolagents`, as shown in the diagram above from [Executable Code Actions Elicit Better LLM Agents](https://huggingface.co/papers/2402.01030).
+However, research shows that **tool-calling LLMs work more effectively with code directly**. This is a core principle of `smolagents`, as shown in the panels above, from [Executable Code Actions Elicit Better LLM Agents](https://huggingface.co/papers/2402.01030).
 
 Writing actions in code rather than JSON offers several key advantages:
 

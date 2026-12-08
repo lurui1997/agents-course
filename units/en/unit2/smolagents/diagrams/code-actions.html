@@ -1,0 +1,30 @@
+<div style="margin: 1.25rem 0 1.5rem; overflow-x: auto;">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 560" style="width: 100%; max-width: 720px; height: auto; display: block; background: #FFFFFF;">
+<title>Code actions</title>
+<desc>A code agent prices every country inside one Python block, using a loop and min, and reaches the same answer: Japan at 904.00 USD.</desc>
+<rect x="0.5" y="0.5" width="719" height="559" rx="18" fill="#FFFFFF" stroke="#E7E5E4"></rect>
+<rect x="0.5" y="0.5" width="6" height="559" rx="3" fill="#60A5FA"></rect>
+<text x="28" y="40" text-anchor="start" font-family="Inter, sans-serif" font-size="12" font-weight="600" fill="#1D4ED8">2 OF 2</text>
+<text x="28" y="70" text-anchor="start" font-family="Inter, sans-serif" font-size="22" font-weight="600" fill="#1C1917">Code actions</text>
+<text x="28" y="96" text-anchor="start" font-family="Inter, sans-serif" font-size="14" font-weight="400" fill="#57534E">One code block calls the tools, loops over every country, and finishes the task.</text>
+<rect x="24" y="118" width="672" height="58" rx="12" fill="#F5F3FF"></rect>
+<rect x="40" y="136.0" width="76" height="22" rx="11" fill="#F5F3FF"></rect>
+<text x="78.0" y="151.0" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" font-weight="600" fill="#6D28D9">Think</text>
+<text x="132" y="153" text-anchor="start" font-family="Inter, sans-serif" font-size="15" font-weight="500" fill="#1C1917">Compare the final price in USD for each country.</text>
+<rect x="24" y="190" width="672" height="252" rx="12" fill="#F8FAFC" stroke="#E2E8F0"></rect>
+<rect x="40" y="206" width="76" height="22" rx="11" fill="#FFFBEB"></rect>
+<text x="78.0" y="221" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" font-weight="600" fill="#B45309">Action</text>
+<text x="132" y="222" text-anchor="start" font-family="Inter, sans-serif" font-size="15" font-weight="600" fill="#1C1917">One Python block</text>
+<text x="44" y="250" font-family="JetBrains Mono, ui-monospace, monospace" font-size="13.5" fill="#0F172A"><tspan fill="#0F172A" font-weight="400">final_prices = []</tspan></text>
+<text x="44" y="274" font-family="JetBrains Mono, ui-monospace, monospace" font-size="13.5" fill="#0F172A"><tspan fill="#6D28D9" font-weight="600">for </tspan><tspan fill="#0F172A" font-weight="400">country </tspan><tspan fill="#6D28D9" font-weight="600">in </tspan><tspan fill="#0F172A" font-weight="400">[</tspan><tspan fill="#B45309" font-weight="400">"USA"</tspan><tspan fill="#0F172A" font-weight="400">, </tspan><tspan fill="#B45309" font-weight="400">"Japan"</tspan><tspan fill="#0F172A" font-weight="400">, </tspan><tspan fill="#B45309" font-weight="400">"Germany"</tspan><tspan fill="#0F172A" font-weight="400">, </tspan><tspan fill="#B45309" font-weight="400">"India"</tspan><tspan fill="#0F172A" font-weight="400">]:</tspan></text>
+<text x="72" y="298" font-family="JetBrains Mono, ui-monospace, monospace" font-size="13.5" fill="#0F172A"><tspan fill="#0F172A" font-weight="400">rate, tax = </tspan><tspan fill="#0369A1" font-weight="600">lookup_rates</tspan><tspan fill="#0F172A" font-weight="400">(country)</tspan></text>
+<text x="72" y="322" font-family="JetBrains Mono, ui-monospace, monospace" font-size="13.5" fill="#0F172A"><tspan fill="#0F172A" font-weight="400">price = </tspan><tspan fill="#0369A1" font-weight="600">lookup_phone_price</tspan><tspan fill="#0F172A" font-weight="400">(</tspan><tspan fill="#B45309" font-weight="400">"CodeAct 1"</tspan><tspan fill="#0F172A" font-weight="400">, country)</tspan></text>
+<text x="72" y="346" font-family="JetBrains Mono, ui-monospace, monospace" font-size="13.5" fill="#0F172A"><tspan fill="#0F172A" font-weight="400">shipping = </tspan><tspan fill="#0369A1" font-weight="600">estimate_shipping_cost</tspan><tspan fill="#0F172A" font-weight="400">(country)</tspan></text>
+<text x="72" y="370" font-family="JetBrains Mono, ui-monospace, monospace" font-size="13.5" fill="#0F172A"><tspan fill="#0F172A" font-weight="400">final_prices.append(</tspan><tspan fill="#0369A1" font-weight="600">estimate_final_price</tspan><tspan fill="#0F172A" font-weight="400">(price, rate, tax, shipping))</tspan></text>
+<text x="44" y="394" font-family="JetBrains Mono, ui-monospace, monospace" font-size="13.5" fill="#0F172A"><tspan fill="#0F172A" font-weight="400">best_price = </tspan><tspan fill="#0369A1" font-weight="600">min</tspan><tspan fill="#0F172A" font-weight="400">(final_prices)</tspan></text>
+<rect x="24" y="458" width="672" height="58" rx="12" fill="#F0F9FF"></rect>
+<rect x="40" y="476.0" width="76" height="22" rx="11" fill="#F0F9FF"></rect>
+<text x="78.0" y="491.0" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" font-weight="600" fill="#0369A1">Answer</text>
+<text x="132" y="493" text-anchor="start" font-family="Inter, sans-serif" font-size="15" font-weight="600" fill="#1C1917">Same answer: Japan, at 904.00 USD.</text>
+</svg>
+</div>
